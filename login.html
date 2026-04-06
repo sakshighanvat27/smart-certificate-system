@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <style>
+        body { text-align:center; font-family:Arial; }
+        .box { margin-top:100px; }
+        input, button { padding:10px; margin:10px; }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Login</h2>
+
+    <input type="text" id="user" placeholder="Username"><br>
+    <input type="password" id="pass" placeholder="Password"><br>
+
+    <button onclick="login()">Login</button>
+</div>
+
+<script>
+function login(){
+    let u = document.getElementById("user").value;
+    let p = document.getElementById("pass").value;
+
+    if(u=="admin" && p=="1234"){
+        window.location.href="admin.html";
+    } else {
+        window.location.href="index.html";
+    }
+}
+</script>
+
+</body>
+</html>

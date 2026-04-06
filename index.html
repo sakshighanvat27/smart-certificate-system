@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Certificate System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Smart Certificate System</h1>
+<a href="login.html">
+    <button>Admin Login</button>
+</a>
+<h2>Apply for Certificate</h2>
+<form id="form">
+    <label>Full Name</label><br>
+<input type="text" placeholder="Full Name" required><br><br>
+
+<label>Aadhar Number</label><br>
+<input type="text" placeholder="Aadhar Number" required><br><br>
+    <select>
+        <option>Birth Certificate</option>
+        <option>Death Certificate</option>
+    </select><br><br>
+
+    <button type="submit">Apply</button>
+</form>
+
+<p id="msg"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
+<p>Your Application ID: <span id="id"></span></p>
